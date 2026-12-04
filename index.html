@@ -1,93 +1,209 @@
 <!doctype html>
-<html lang="en">
+<html lang="vi">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#08090c">
-  <meta name="description" content="Project overview and navigation dashboard for Sandboxcode Docs, an open-source documentation repository based on GitHub Docs.">
-  <title>Sandboxcode Docs — Project Overview</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08090b">
+  <meta name="description" content="Huỳnh Hoài Thương — Developer, Automation Engineer and Designer. Khám phá các dự án mã nguồn mở, công cụ phát triển và sản phẩm đang xây dựng.">
+  <meta property="og:title" content="Huỳnh Thương — Developer & Builder">
+  <meta property="og:description" content="Engineering, automation, product design and open source.">
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/241179063?v=4">
+  <title>Huỳnh Thương — Developer & Builder</title>
+  <link rel="preconnect" href="https://avatars.githubusercontent.com">
+  <link rel="preconnect" href="https://api.github.com">
   <style>
-    :root{color-scheme:dark;--bg:#08090c;--panel:#101216;--panel2:#0c0e12;--line:#292d35;--muted:#9299a6;--fg:#f3f5f8;--blue:#78a9ff;--green:#78dba9;--mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -15%,#172238 0,transparent 38%),var(--bg);color:var(--fg);font:15px/1.6 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-    a{color:inherit;text-decoration:none}a:hover{color:var(--blue)}.wrap{max-width:1160px;margin:auto;padding:0 24px}.top{height:66px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.brand{font:600 14px var(--mono);letter-spacing:-.04em}.brand span{color:var(--blue)}.nav{display:flex;gap:22px;color:var(--muted);font-size:13px}.hero{padding:76px 0 54px}.eyebrow{font:12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--green)}h1{font-size:clamp(38px,7vw,70px);line-height:1.02;letter-spacing:-.065em;margin:18px 0;max-width:800px}.lead{max-width:720px;color:#aeb5c1;font-size:17px}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.btn{border:1px solid #454b57;padding:10px 15px;font:12px var(--mono);display:inline-flex;gap:9px;align-items:center}.btn.primary{background:#f3f5f8;color:#090a0d;border-color:#f3f5f8}.btn:hover{border-color:var(--blue);color:var(--blue)}.btn.primary:hover{color:#090a0d;background:#d9e6ff}
-    .stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);margin:12px 0 56px}.stat{padding:18px 20px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{display:block;font:600 20px var(--mono)}.stat small{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.08em}
-    section{padding:0 0 56px}.section-head{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:20px}.section-head h2{font-size:19px;letter-spacing:-.03em;margin:0}.section-head span{font:11px var(--mono);color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.card{background:linear-gradient(145deg,var(--panel),var(--panel2));border:1px solid var(--line);padding:20px;min-height:156px;display:flex;flex-direction:column}.card:hover{border-color:#58677f}.card .tag{font:10px var(--mono);color:var(--green);text-transform:uppercase;letter-spacing:.1em}.card h3{font-size:16px;margin:12px 0 5px}.card p{color:var(--muted);font-size:13px;margin:0 0 16px}.card .arrow{margin-top:auto;color:var(--blue);font:11px var(--mono)}.split{display:grid;grid-template-columns:1.1fr .9fr;gap:14px}.panel{border:1px solid var(--line);background:var(--panel2);padding:22px}.panel h3{font-size:15px;margin:0 0 14px}.tree{font:12px/2 var(--mono);color:#b9c1ce;white-space:pre-wrap}.tree b{color:var(--blue);font-weight:500}.rowlink{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid #20242b;font-size:13px}.rowlink:last-child{border:0}.rowlink span:last-child{color:var(--muted);font:11px var(--mono)}.notice{border-left:2px solid var(--blue);padding:13px 16px;background:#101722;color:#b7c3d4;font-size:13px}.footer{border-top:1px solid var(--line);padding:25px 0 38px;color:var(--muted);font:11px var(--mono);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-    @media(max-width:760px){.nav{gap:12px}.nav a:nth-child(2){display:none}.hero{padding-top:54px}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.grid{grid-template-columns:1fr}.split{grid-template-columns:1fr}.wrap{padding:0 17px}.section-head{align-items:start;gap:12px;flex-direction:column}}
+    :root{color-scheme:dark;--bg:#08090b;--surface:#0e1014;--surface2:#12151b;--line:#292d35;--muted:#9299a6;--text:#f3f5f8;--soft:#c3c9d3;--accent:#9bbcff;--green:#9de2bd;--mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace;--sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:radial-gradient(ellipse at 82% -12%,#172338 0,transparent 35%),var(--bg);color:var(--text);font:15px/1.65 var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}button,a{-webkit-tap-highlight-color:transparent}.shell{width:min(1120px,calc(100% - 48px));margin:auto}.header{height:70px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font:700 14px var(--mono);letter-spacing:-.06em}.brand i{font-style:normal;color:var(--accent)}.nav{display:flex;align-items:center;gap:25px;color:var(--muted);font-size:12px}.nav a:hover{color:var(--text)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 11px;font:12px var(--mono)}
+    .hero{padding:92px 0 70px;display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:58px;align-items:center}.eyebrow,.kicker{font:11px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--green)}h1{font-size:clamp(42px,7vw,76px);line-height:.99;letter-spacing:-.075em;margin:19px 0 22px;max-width:750px}.hero h1 span{color:var(--accent)}.intro{max-width:690px;color:#b3bac5;font-size:17px;line-height:1.8}.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}.button{display:inline-flex;align-items:center;gap:9px;border:1px solid #454b57;padding:11px 15px;font:11px var(--mono);letter-spacing:.04em;transition:.18s}.button.primary{background:var(--text);color:#090a0d;border-color:var(--text)}.button:hover{border-color:var(--accent);color:var(--accent)}.button.primary:hover{background:#dce8ff;color:#08090b}.profile{justify-self:end;width:250px}.avatar-wrap{position:relative;border:1px solid #414957;padding:9px;background:#10141b}.avatar{display:block;width:100%;aspect-ratio:1;object-fit:cover;filter:saturate(.85)}.avatar-caption{display:flex;justify-content:space-between;gap:10px;padding:12px 2px 0;color:var(--muted);font:10px var(--mono);text-transform:uppercase}.online{color:var(--green)}
+    .metrics{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);margin:0 0 76px;background:#0b0d11}.metric{padding:17px 20px;border-right:1px solid var(--line)}.metric:last-child{border:0}.metric strong{display:block;font:600 24px var(--mono);letter-spacing:-.05em}.metric small{font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}.metric .pending{color:var(--muted);font-size:17px}
+    section{padding:0 0 76px}.section-title{display:flex;justify-content:space-between;align-items:end;gap:20px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:24px}.section-title h2{font-size:22px;letter-spacing:-.045em;margin:0}.section-title span{font:10px var(--mono);color:var(--muted);letter-spacing:.1em}.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}.panel{border:1px solid var(--line);background:linear-gradient(145deg,#11141a,#0c0e12);padding:25px}.panel h3{font-size:15px;margin:0 0 12px}.panel p{color:#aab2bf;margin:0}.focus-list{list-style:none;margin:0;padding:0}.focus-list li{padding:11px 0;border-bottom:1px solid #242831;color:#c6ccd5;font-size:13px}.focus-list li:last-child{border:0}.focus-list b{color:var(--text);font-weight:600}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.project{border:1px solid var(--line);background:linear-gradient(145deg,var(--surface2),var(--surface));padding:21px;min-height:188px;display:flex;flex-direction:column;transition:border-color .2s}.project:hover{border-color:#657a9b}.project-top{display:flex;justify-content:space-between;gap:12px}.project-type{font:10px var(--mono);color:var(--green);letter-spacing:.09em;text-transform:uppercase}.project h3{font-size:18px;letter-spacing:-.03em;margin:13px 0 5px}.project p{font-size:13px;color:var(--muted);margin:0 0 18px}.project-foot{margin-top:auto;display:flex;flex-wrap:wrap;gap:7px;align-items:center}.mini{font:10px var(--mono);border:1px solid #303640;color:#aeb7c5;padding:3px 7px}.project-link{margin-left:auto;color:var(--accent);font:10px var(--mono)}
+    .stack{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stack-group{border:1px solid var(--line);padding:20px;background:#0d0f13}.stack-group h3{font:11px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin:0 0 14px}.chips{display:flex;flex-wrap:wrap;gap:7px}.chip{font:11px var(--mono);border:1px solid #343a45;padding:6px 8px;color:#d0d6df}
+    .connect{display:flex;flex-wrap:wrap;gap:10px}.social{border:1px solid var(--line);padding:12px 14px;font:11px var(--mono);color:#c1c8d3}.social:hover{border-color:var(--accent);color:var(--accent)}.footer{border-top:1px solid var(--line);padding:24px 0 38px;color:var(--muted);font:10px var(--mono);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:760px){.shell{width:calc(100% - 34px)}.header{height:62px}.nav{display:none;position:absolute;z-index:5;top:62px;left:0;right:0;padding:18px 20px 22px;background:#0b0d11;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:15px}.nav.open{display:flex}.menu{display:block}.hero{padding:56px 0 48px;grid-template-columns:1fr;gap:28px}.profile{grid-row:1;justify-self:start;width:124px}.avatar-wrap{padding:5px}.avatar-caption{font-size:8px;padding-top:7px}h1{font-size:clamp(42px,12vw,62px);margin:14px 0 17px}.intro{font-size:15px}.metrics{grid-template-columns:repeat(2,1fr);margin-bottom:60px}.metric{padding:14px 15px}.metric:nth-child(2){border-right:0}.metric:nth-child(-n+2){border-bottom:1px solid var(--line)}.metric strong{font-size:21px}.about-grid,.projects{grid-template-columns:1fr}.stack{grid-template-columns:1fr}section{padding-bottom:60px}.section-title{align-items:start;flex-direction:column;gap:5px}.panel{padding:20px}.project{min-height:170px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
   </style>
 </head>
 <body>
-  <header class="wrap top">
-    <a class="brand" href="#top">SANDBOXCODE<span> / DOCS</span></a>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="#overview">Overview</a><a href="#structure">Structure</a><a href="#resources">Resources</a>
-      <a href="https://github.com/zskbot/sandboxcode-docs">GitHub ↗</a>
+  <header class="shell header">
+    <a class="brand" href="#home">HT<span style="color:var(--accent)">.</span> <i>HUỲNH THƯƠNG</i></a>
+    <nav class="nav" id="nav" aria-label="Điều hướng chính">
+      <a href="#about">Giới thiệu</a><a href="#projects">Dự án</a><a href="#stack">Công nghệ</a><a href="#contact">Liên hệ</a><a href="https://github.com/zskbot">GitHub ↗</a>
     </nav>
+    <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">MENU ☰</button>
   </header>
-  <main id="top" class="wrap">
-    <section class="hero" id="overview">
-      <div class="eyebrow">Open-source documentation · Project dashboard</div>
-      <h1>Documentation,<br>built in the open.</h1>
-      <p class="lead">A project overview for Sandboxcode Docs — a public fork of GitHub's documentation platform. Explore the documentation content, development tooling, contribution guidance, and project activity from one place.</p>
-      <div class="actions">
-        <a class="btn primary" href="https://github.com/zskbot/sandboxcode-docs">↗ OPEN REPOSITORY</a>
-        <a class="btn" href="https://github.com/zskbot/sandboxcode-docs/tree/main">BROWSE SOURCE</a>
-        <a class="btn" href="https://github.com/zskbot/sandboxcode-docs/issues">VIEW ISSUES</a>
-      </div>
-    </section>
-    <div class="stats" aria-label="Repository facts">
-      <div class="stat"><strong>PUBLIC</strong><small>Visibility</small></div>
-      <div class="stat"><strong>main</strong><small>Default branch</small></div>
-      <div class="stat"><strong>TypeScript</strong><small>Primary language</small></div>
-      <div class="stat"><strong>MIT + CC BY 4.0</strong><small>Declared licensing</small></div>
-    </div>
 
-    <section id="modules">
-      <div class="section-head"><h2>Explore the project</h2><span>01 / MODULES</span></div>
-      <div class="grid">
-        <a class="card" href="https://github.com/zskbot/sandboxcode-docs/tree/main/content"><span class="tag">Documentation</span><h3>Content library</h3><p>Browse documentation pages, guides, tutorials, and product references.</p><span class="arrow">OPEN CONTENT ↗</span></a>
-        <a class="card" href="https://github.com/zskbot/sandboxcode-docs/tree/main/data"><span class="tag">Structured data</span><h3>Data & reusable content</h3><p>Explore shared data, reusable snippets, and supporting documentation resources.</p><span class="arrow">OPEN DATA ↗</span></a>
-        <a class="card" href="https://github.com/zskbot/sandboxcode-docs/tree/main/src"><span class="tag">Application</span><h3>Platform source</h3><p>Inspect the TypeScript application, rendering pipeline, and internal tooling.</p><span class="arrow">OPEN SOURCE ↗</span></a>
-        <a class="card" href="https://github.com/zskbot/sandboxcode-docs/tree/main/.github"><span class="tag">Automation</span><h3>GitHub workflows</h3><p>Review repository automation, contribution templates, and CI configuration.</p><span class="arrow">OPEN WORKFLOWS ↗</span></a>
-        <a class="card" href="https://github.com/zskbot/sandboxcode-docs/blob/main/package.json"><span class="tag">Developer tooling</span><h3>Scripts & commands</h3><p>Find development, build, lint, test, and content-maintenance commands.</p><span class="arrow">VIEW PACKAGE.JSON ↗</span></a>
-        <a class="card" href="https://github.com/zskbot/sandboxcode-docs/blob/main/README.md"><span class="tag">Getting started</span><h3>Project README</h3><p>Read the repository introduction, contributor paths, sync notes, and license summary.</p><span class="arrow">READ README ↗</span></a>
-      </div>
-    </section>
-
-    <section id="structure">
-      <div class="section-head"><h2>Architecture at a glance</h2><span>02 / STRUCTURE</span></div>
-      <div class="split">
-        <div class="panel"><h3>Repository map</h3><div class="tree"><b>sandboxcode-docs/</b>
-├── content/       Documentation pages
-├── data/          Shared content data
-├── src/           TypeScript application & tooling
-├── .github/       Workflows and contribution config
-├── package.json   Scripts and dependencies
-├── README.md      Project entry point
-└── index.html     This overview dashboard</div></div>
-        <div class="panel"><h3>Technology & workflow</h3>
-          <div class="rowlink"><span>Application language</span><span>TypeScript</span></div>
-          <div class="rowlink"><span>Web framework</span><span>Next.js</span></div>
-          <div class="rowlink"><span>Build command</span><span>npm run build</span></div>
-          <div class="rowlink"><span>Test runner</span><span>Vitest</span></div>
-          <div class="rowlink"><span>Static analysis</span><span>ESLint / TSC</span></div>
-          <div class="rowlink"><span>Package manager</span><span>npm</span></div>
+  <main id="home" class="shell">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Developer · Automation · Design · Open source</div>
+        <h1>Xin chào, mình là<br><span>Huỳnh Thương.</span></h1>
+        <p class="intro">Mình xây dựng công cụ cho lập trình viên, tự động hóa quy trình và thiết kế sản phẩm web. Mình thích kết hợp kỹ thuật phần mềm, tư duy sản phẩm và trải nghiệm giao diện để biến ý tưởng thành những công cụ hữu ích, dễ tiếp cận và có thể mở rộng.</p>
+        <div class="cta">
+          <a class="button primary" href="#projects">KHÁM PHÁ DỰ ÁN ↘</a>
+          <a class="button" href="https://github.com/zskbot">GITHUB PROFILE ↗</a>
+          <a class="button" href="mailto:Nvht25052002@gmail.com">LIÊN HỆ ↗</a>
         </div>
       </div>
-      <p class="notice">Repository context: this project identifies itself as Sandboxcode Docs in its README and as a fork of the public GitHub Docs repository in GitHub metadata. Check the README and upstream project before making infrastructure or application-level changes.</p>
+      <aside class="profile">
+        <div class="avatar-wrap">
+          <img class="avatar" src="https://avatars.githubusercontent.com/u/241179063?v=4" alt="Ảnh đại diện GitHub của Huỳnh Thương" width="250" height="250">
+        </div>
+        <div class="avatar-caption"><span>VIETNAM · OPEN SOURCE</span><span class="online">● BUILDING</span></div>
+      </aside>
     </section>
 
-    <section id="resources">
-      <div class="section-head"><h2>Project resources</h2><span>03 / QUICK ACCESS</span></div>
-      <div class="grid">
-        <a class="card" href="https://github.com/zskbot/sandboxcode-docs/pulls"><span class="tag">Collaboration</span><h3>Pull requests</h3><p>Review proposed changes and contribute through the PR workflow.</p><span class="arrow">OPEN PULL REQUESTS ↗</span></a>
-        <a class="card" href="https://github.com/zskbot/sandboxcode-docs/actions"><span class="tag">Delivery</span><h3>Actions & CI</h3><p>Inspect workflow runs and automated checks.</p><span class="arrow">OPEN ACTIONS ↗</span></a>
-        <a class="card" href="https://github.com/zskbot/sandboxcode-docs/branches"><span class="tag">Source control</span><h3>Branches</h3><p>Browse active development branches and commit history.</p><span class="arrow">BROWSE BRANCHES ↗</span></a>
-        <a class="card" href="https://github.com/github/docs"><span class="tag">Upstream</span><h3>GitHub Docs</h3><p>Compare this fork with the upstream documentation project.</p><span class="arrow">OPEN UPSTREAM ↗</span></a>
-        <a class="card" href="https://docs.github.com/en/contributing"><span class="tag">Guidelines</span><h3>Contributing guide</h3><p>Learn how to propose documentation improvements.</p><span class="arrow">READ GUIDELINES ↗</span></a>
-        <a class="card" href="https://github.com/zskbot/sandboxcode-docs/blob/main/LICENSE"><span class="tag">Legal</span><h3>License</h3><p>Review the documentation and content licensing terms.</p><span class="arrow">VIEW LICENSE ↗</span></a>
+    <div class="metrics" aria-label="Số liệu GitHub cập nhật trực tiếp">
+      <div class="metric"><strong id="repo-count" class="pending">—</strong><small>Public repositories</small></div>
+      <div class="metric"><strong id="followers" class="pending">—</strong><small>GitHub followers</small></div>
+      <div class="metric"><strong id="stars" class="pending">—</strong><small>Total public stars</small></div>
+      <div class="metric"><strong id="forks" class="pending">—</strong><small>Total public forks</small></div>
+    </div>
+
+    <section id="about">
+      <div class="section-title"><h2>Về Huỳnh Thương</h2><span>01 / ABOUT</span></div>
+      <div class="about-grid">
+        <article class="panel">
+          <h3>Kỹ thuật, tự động hóa và trải nghiệm sản phẩm</h3>
+          <p>Mình tập trung vào hệ sinh thái công cụ phát triển và ứng dụng web: từ CLI, API, dashboard đến tích hợp cloud và AI. Trong mỗi dự án, mình quan tâm đến cấu trúc rõ ràng, khả năng bảo trì, tài liệu dễ hiểu và trải nghiệm tốt trên cả desktop lẫn điện thoại.</p>
+          <p style="margin-top:13px">Ngoài lập trình, mình cũng tham gia thiết kế giao diện và xây dựng hệ thống nhận diện sản phẩm. Mục tiêu là tạo ra phần mềm không chỉ chạy tốt mà còn dễ dùng và có tính nhất quán.</p>
+        </article>
+        <aside class="panel">
+          <h3>Mình thường làm việc với</h3>
+          <ul class="focus-list">
+            <li><b>Developer tools</b> — CLI, API, SDK và tiện ích mã nguồn mở</li>
+            <li><b>Automation</b> — CI/CD, workflow và tích hợp dịch vụ</li>
+            <li><b>Web engineering</b> — frontend, backend và dashboard</li>
+            <li><b>AI tooling</b> — assistant, agent và ứng dụng AI</li>
+            <li><b>Product design</b> — UI systems và responsive experience</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-title"><h2>Dự án tiêu biểu</h2><span>02 / SELECTED WORK</span></div>
+      <div class="projects">
+        <a class="project" href="https://github.com/zskbot/ocodejs-cli">
+          <div class="project-top"><span class="project-type">Developer platform</span><span class="mini" data-repo="ocodejs-cli">GitHub</span></div>
+          <h3>OCodeJS CLI</h3><p>Bộ công cụ dòng lệnh hướng đến việc đơn giản hóa quy trình phát triển và thao tác với hệ sinh thái OCodeJS.</p>
+          <div class="project-foot"><span class="mini">CLI</span><span class="mini">Developer tools</span><span class="project-link">VIEW REPOSITORY ↗</span></div>
+        </a>
+        <a class="project" href="https://github.com/zskbot/visual-json">
+          <div class="project-top"><span class="project-type">Developer utility</span><span class="mini" data-repo="visual-json">GitHub</span></div>
+          <h3>Visual JSON</h3><p>Công cụ hỗ trợ quan sát và làm việc với dữ liệu JSON trực quan hơn.</p>
+          <div class="project-foot"><span class="mini">JSON</span><span class="mini">Visualization</span><span class="project-link">VIEW REPOSITORY ↗</span></div>
+        </a>
+        <a class="project" href="https://github.com/zskbot/github-tools">
+          <div class="project-top"><span class="project-type">Automation</span><span class="mini" data-repo="github-tools">GitHub</span></div>
+          <h3>GitHub Tools</h3><p>Các tiện ích và workflow hỗ trợ làm việc với GitHub và repository.</p>
+          <div class="project-foot"><span class="mini">GitHub API</span><span class="mini">Workflow</span><span class="project-link">VIEW REPOSITORY ↗</span></div>
+        </a>
+        <a class="project" href="https://github.com/zskbot/clipviet">
+          <div class="project-top"><span class="project-type">Web product</span><span class="mini" data-repo="clipviet">GitHub</span></div>
+          <h3>ClipViet</h3><p>Dự án nền tảng video và trải nghiệm nội dung, tập trung vào giao diện web và tích hợp dịch vụ.</p>
+          <div class="project-foot"><span class="mini">Web</span><span class="mini">Media</span><span class="project-link">VIEW REPOSITORY ↗</span></div>
+        </a>
+        <a class="project" href="https://github.com/zskbot/ask-ocodejs">
+          <div class="project-top"><span class="project-type">AI assistant</span><span class="mini" data-repo="ask-ocodejs">GitHub</span></div>
+          <h3>Ask OCodeJS</h3><p>Trải nghiệm trợ lý AI hướng đến việc hỗ trợ khám phá và sử dụng hệ sinh thái công cụ phát triển.</p>
+          <div class="project-foot"><span class="mini">AI</span><span class="mini">Developer experience</span><span class="project-link">VIEW REPOSITORY ↗</span></div>
+        </a>
+        <a class="project" href="https://github.com/zskbot">
+          <div class="project-top"><span class="project-type">Open source</span><span class="mini">GitHub</span></div>
+          <h3>More experiments</h3><p>Khám phá các repository công khai khác: thử nghiệm, thư viện, công cụ tự động hóa và sản phẩm đang phát triển.</p>
+          <div class="project-foot"><span class="mini">Explore</span><span class="project-link">ALL REPOSITORIES ↗</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section id="stack">
+      <div class="section-title"><h2>Công nghệ & công cụ</h2><span>03 / TOOLBOX</span></div>
+      <div class="stack">
+        <div class="stack-group"><h3>Languages</h3><div class="chips"><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">Python</span><span class="chip">PHP</span><span class="chip">Go</span><span class="chip">Rust</span><span class="chip">Bash</span></div></div>
+        <div class="stack-group"><h3>Web & backend</h3><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">Node.js</span><span class="chip">REST API</span><span class="chip">PostgreSQL</span></div></div>
+        <div class="stack-group"><h3>Cloud & design</h3><div class="chips"><span class="chip">Cloudflare</span><span class="chip">Docker</span><span class="chip">GitHub Actions</span><span class="chip">Firebase</span><span class="chip">Figma</span><span class="chip">Photoshop</span><span class="chip">Blender</span></div></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-title"><h2>Kết nối & cộng tác</h2><span>04 / CONTACT</span></div>
+      <p style="color:var(--muted);max-width:650px;margin:0 0 20px">Mình luôn cởi mở với những ý tưởng và cơ hội cộng tác về developer tools, mã nguồn mở, tự động hóa, AI và thiết kế sản phẩm.</p>
+      <div class="connect">
+        <a class="social" href="https://github.com/zskbot">GITHUB ↗</a>
+        <a class="social" href="https://www.gitlab.com/Velclaw.ai">GITLAB ↗</a>
+        <a class="social" href="https://www.x.com/Huynhthuongg">X ↗</a>
+        <a class="social" href="https://www.threads.net/@Huynhthuongg">THREADS ↗</a>
+        <a class="social" href="https://Huynhthuongg.hashnode.dev">HASHNODE ↗</a>
+        <a class="social" href="https://www.linkedin.com/in/Huynhthuongg">LINKEDIN ↗</a>
+        <a class="social" href="mailto:Nvht25052002@gmail.com">EMAIL ↗</a>
+        <a class="social" href="https://velclaw.site">WEBSITE ↗</a>
       </div>
     </section>
   </main>
-  <footer class="wrap footer"><span>© SANDBOXCODE DOCS · PROJECT OVERVIEW</span><span>BUILT WITH HTML + CSS · NO BUILD STEP</span></footer>
+
+  <footer class="shell footer"><span>© <span id="year"></span> HUỲNH THƯƠNG · BUILT IN THE OPEN</span><span>HTML · CSS · JAVASCRIPT · GITHUB API</span></footer>
+
+  <script>
+    const number = value => new Intl.NumberFormat('en-US').format(value ?? 0);
+    const setMetric = (id, value) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.textContent = number(value);
+      el.classList.remove('pending');
+    };
+    async function loadGitHubOverview() {
+      const headers = { Accept: 'application/vnd.github+json' };
+      try {
+        const response = await fetch('https://api.github.com/users/zskbot', { headers });
+        if (!response.ok) throw new Error('GitHub profile API returned ' + response.status);
+        const user = await response.json();
+        setMetric('repo-count', user.public_repos);
+        setMetric('followers', user.followers);
+
+        let page = 1, repositories = [], batch;
+        do {
+          const repoResponse = await fetch('https://api.github.com/users/zskbot/repos?type=owner&sort=updated&per_page=100&page=' + page, { headers });
+          if (!repoResponse.ok) throw new Error('GitHub repositories API returned ' + repoResponse.status);
+          batch = await repoResponse.json();
+          repositories = repositories.concat(batch);
+          page += 1;
+        } while (batch.length === 100 && page <= 10);
+
+        const totals = repositories.reduce((sum, repo) => {
+          if (!repo.fork) {
+            sum.stars += repo.stargazers_count || 0;
+            sum.forks += repo.forks_count || 0;
+          }
+          return sum;
+        }, { stars: 0, forks: 0 });
+        setMetric('stars', totals.stars);
+        setMetric('forks', totals.forks);
+
+        repositories.forEach(repo => {
+          const badge = document.querySelector('[data-repo="' + repo.name + '"]');
+          if (badge) badge.textContent = '★ ' + number(repo.stargazers_count) + '  · ⑂ ' + number(repo.forks_count);
+        });
+      } catch (error) {
+        ['repo-count','followers','stars','forks'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) { el.textContent = '—'; el.title = 'GitHub API is temporarily unavailable'; }
+        });
+        console.warn('Unable to load live GitHub overview:', error);
+      }
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menu = document.getElementById('menu');
+    const nav = document.getElementById('nav');
+    menu.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      menu.setAttribute('aria-expanded', String(open));
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      menu.setAttribute('aria-expanded', 'false');
+    }));
+    loadGitHubOverview();
+  </script>
 </body>
 </html>
