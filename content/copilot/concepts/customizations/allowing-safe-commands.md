@@ -1,4 +1,4 @@
----
+---  
 title: Allowing safe commands to run without manual approval
 shortTitle: '{% data variables.copilot.assisted_permissions_caps %}'
 allowTitleToDifferFromFilename: true
